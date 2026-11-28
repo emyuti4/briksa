@@ -17,7 +17,7 @@ UI/UX design case study and Figma prototype documentation for a waste-to-briquet
 4. **UI Design & Interactive Prototyping (Figma):** Developing clean, readable interfaces and clickable prototype flows to demonstrate how the solution works.
 
 ## 🔗 Prototype & Assets
-- **Figma Prototype:** `https://www.figma.com/proto/TvyDuCHwXuhFMmODwx9FNR/Prototype-Briksa?node-id=0-753&p=f&t=xEBkEqra1fbEh2Q8-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A763&show-proto-sidebar=1`
+- **Figma Prototype:** (https://www.figma.com/proto/TvyDuCHwXuhFMmODwx9FNR/Prototype-Briksa?node-id=0-753&p=f&t=xEBkEqra1fbEh2Q8-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A763&show-proto-sidebar=1)
 
 ## 👩‍🎨 Author
 Designed by **Alma Mutiara Fadillah Manik** — Applied Software Engineering student at Telkom University (School of Applied Science) & aspiring UI/UX Designer.
