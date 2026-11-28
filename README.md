@@ -18,6 +18,7 @@ UI/UX design case study and Figma prototype documentation for a waste-to-briquet
 
 ## 🔗 Prototype & Assets
 - **Figma Prototype:** (https://www.figma.com/proto/TvyDuCHwXuhFMmODwx9FNR/Prototype-Briksa?node-id=0-753&p=f&t=xEBkEqra1fbEh2Q8-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A763&show-proto-sidebar=1)
+- - **LinkedIn:** [Alma Mutiara Fadillah Manik](www.linkedin.com/in/alma-mutiara-fadillah-manik-a6474a288)
 
 ## 👩‍🎨 Author
 Designed by **Alma Mutiara Fadillah Manik** — Applied Software Engineering student at Telkom University (School of Applied Science) & aspiring UI/UX Designer.
